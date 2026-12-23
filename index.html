@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>M5StickS3 ライブ通話版ファームウェア書き込み</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+  body { font-family: sans-serif; margin: 2em; line-height: 1.7; }
+  .warn { color: #b00; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>M5StickS3 ライブ通話版ファームウェア</h1>
+<p>M5StickS3をUSBで接続してから、下のボタンを押してください。</p>
+<p class="warn">注意：「デバイスを消去する」という選択肢が出ても、チェックは入れないでください（ペアリングとWi-Fi設定が消えてしまいます）。</p>
+<esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+</body>
+</html>
